@@ -69,6 +69,7 @@ module "storage" {
   public_subnets       = module.networking.public_subnets
   private_subnets      = module.networking.private_subnets
   redis_security_group = module.networking.redis_security_group
+  alb_dns_name         = module.compute.alb_dns_name
 }
 
 #============Monitoring Module============

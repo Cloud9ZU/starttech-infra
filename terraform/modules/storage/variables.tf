@@ -17,3 +17,7 @@ variable "private_subnets" {
 variable "redis_security_group" {
   type = string
 }
+
+variable "alb_dns_name" {
+  type = string
+}
