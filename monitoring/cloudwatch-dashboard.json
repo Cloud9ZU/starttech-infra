@@ -16,7 +16,7 @@
             "AWS/ApplicationELB",
             "RequestCount",
             "TargetGroup",
-            "targetgroup/prod-backend-tg/5b624032b192ed0f"
+            "targetgroup/cloud-backend-tg/5b624032b192ed0f"
           ]
         ]
       }
@@ -37,7 +37,7 @@
             "AWS/ApplicationELB",
             "UnHealthyHostCount",
             "TargetGroup",
-            "targetgroup/prod-backend-tg/5b624032b192ed0f"
+            "targetgroup/cloud-backend-tg/5b624032b192ed0f"
           ]
         ]
       }

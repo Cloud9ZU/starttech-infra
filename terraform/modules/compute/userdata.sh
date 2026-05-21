@@ -6,9 +6,9 @@ set -e
 # =========================================
 
 REGION="us-east-1"
-ACCOUNT_ID="327082974817"
-REPOSITORY="prod-starttech-backend"
-ALLOWED_ORIGINS="http://localhost:5173,http://prod-starttech-frontend-d1581ec0.s3-website-us-east-1.amazonaws.com"
+ACCOUNT_ID="803871199972"
+REPOSITORY="cloud-starttech-backend"
+ALLOWED_ORIGINS="http://localhost:5173,http://cloud-starttech-frontend-d1581ec0.s3-website-us-east-1.amazonaws.com"
 
 # =========================================
 # SYSTEM UPDATE

@@ -1,7 +1,7 @@
 {
   "alarms": [
     {
-      "name": "prod-backend-unhealthy-hosts",
+      "name": "cloud-backend-unhealthy-hosts",
       "namespace": "AWS/ApplicationELB",
       "metricName": "UnHealthyHostCount",
       "comparisonOperator": "GreaterThanThreshold",
@@ -11,7 +11,7 @@
       "statistic": "Average"
     },
     {
-      "name": "prod-backend-high-cpu",
+      "name": "cloud-backend-high-cpu",
       "namespace": "AWS/EC2",
       "metricName": "CPUUtilization",
       "comparisonOperator": "GreaterThanThreshold",

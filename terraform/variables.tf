@@ -7,7 +7,7 @@ variable "aws_region" {
 variable "environment" {
   description = "Environment"
   type        = string
-  default     = "prod"
+  default     = "cloud"
 }
 
 variable "vpc_cidr" {
