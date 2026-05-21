@@ -16,14 +16,13 @@ terraform {
 
   #==========REMOTE BACKEND STATE CONFIGURATION===========
 
-backend "s3" {
+  backend "s3" {
     bucket         = "starttech-terraform-state-803871199972"
     key            = "state/terraform.tfstate"
     region         = "us-east-1"
     dynamodb_table = "terraform-state-lock"
     encrypt        = true
   }
-  
 }
 
 #==========PROVIDERS===========
