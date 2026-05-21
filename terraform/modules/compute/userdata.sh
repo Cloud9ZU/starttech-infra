@@ -50,27 +50,27 @@ docker system prune -af || true
 # =========================================
 
 MONGO_URI=$(aws ssm get-parameter \
-  --name "/starttech/prod/mongo_uri" \
+  --name "/starttech/cloud/mongo_uri" \
   --with-decryption \
   --query "Parameter.Value" \
   --output text \
   --region $REGION)
 
 JWT_SECRET_KEY=$(aws ssm get-parameter \
-  --name "/starttech/prod/jwt_secret" \
+  --name "/starttech/cloud/jwt_secret" \
   --with-decryption \
   --query "Parameter.Value" \
   --output text \
   --region $REGION)
 
 DB_NAME=$(aws ssm get-parameter \
-  --name "/starttech/prod/db_name" \
+  --name "/starttech/cloud/db_name" \
   --query "Parameter.Value" \
   --output text \
   --region $REGION)
 
 REDIS_HOST=$(aws ssm get-parameter \
-  --name "/starttech/prod/redis_host" \
+  --name "/starttech/cloud/redis_host" \
   --query "Parameter.Value" \
   --output text \
   --region $REGION)
